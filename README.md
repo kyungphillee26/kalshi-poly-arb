@@ -27,7 +27,7 @@ Read-only public market data only — no API keys, no orders, no trading code.
 Requires Python 3.11+ (standard library only).
 
 ```bash
-git clone https://github.com/kpleeofficial/kalshi-poly-arb.git
+git clone https://github.com/kyungphillee26/kalshi-poly-arb.git
 cd kalshi-poly-arb
 python3.11 -m arbdash.arb            # http://127.0.0.1:8800
 ```
