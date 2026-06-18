@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: kalshi-poly-arb
+    runtime: python
+    plan: free
+    buildCommand: pip install -e .
+    startCommand: python -m arbdash.arb
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
